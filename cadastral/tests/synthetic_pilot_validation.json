@@ -1,0 +1,50 @@
+{
+  "dataset": "SYNTHETIC DEMO NOT CADASTRAL",
+  "input_features": 100,
+  "output_lines": 216,
+  "selected_tolerance_m": 0,
+  "projected_crs": "EPSG:32647",
+  "candidates": [
+    {
+      "tolerance_m": 0,
+      "vertices": 436,
+      "max_segment_hausdorff_m": 0,
+      "kmz_bytes": 2067,
+      "topology_screen_passed": true
+    },
+    {
+      "tolerance_m": 0.1,
+      "vertices": 436,
+      "max_segment_hausdorff_m": 0,
+      "kmz_bytes": 2067,
+      "topology_screen_passed": true
+    },
+    {
+      "tolerance_m": 0.25,
+      "vertices": 436,
+      "max_segment_hausdorff_m": 0,
+      "kmz_bytes": 2067,
+      "topology_screen_passed": true
+    },
+    {
+      "tolerance_m": 0.5,
+      "vertices": 436,
+      "max_segment_hausdorff_m": 0,
+      "kmz_bytes": 2067,
+      "topology_screen_passed": true
+    },
+    {
+      "tolerance_m": 1,
+      "vertices": 436,
+      "max_segment_hausdorff_m": 0,
+      "kmz_bytes": 2067,
+      "topology_screen_passed": true
+    }
+  ],
+  "outputs": {
+    ".kmz": 2067,
+    ".gpkg": 131072,
+    ".dxf": 46659
+  },
+  "limitations": "Exact shared lines deduplicated. Near-coincident boundaries are not snapped. Simplification screen is not a cadastral accuracy certification. Process pilot areas separately; full-valley memory and tile stitching not implemented."
+}
